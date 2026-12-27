@@ -1,22 +1,31 @@
 # Repository Profile — Grantly
 
-**Audit snapshot:** 26 December 2026 (Asia/Kolkata)  
-**Repository:** PSP-YN/Grantly  
-**Portfolio score:** 73/100 (relative prioritisation).  
-**Status:** targeted review; not a complete audit.
+**Audit snapshot:** 27 December 2026 (Asia/Kolkata)  
+**Repository:** PSP-YN/Grantly · public · default branch main  
+**Portfolio score:** 70/100 (relative prioritisation, not revenue forecast).  
+**Assessment:** PARTIAL — targeted source review.
 
 ## Product identity
+A student-controlled scholarship discovery and application-preparation workspace. Current feature scope includes source-linked scholarship records, transparent profile checks, saved opportunities, document checklist/application stages, annual funding-gap estimates, a personal-statement outline, export/import, deadline calendar export and state/UT portal starting points.
 
-Scholarship discovery and application-preparation workspace aimed at helping students find relevant funding opportunities, understand eligibility, organise documents and track applications.
+## Repository footprint and stack
+- Inspected tree: 108 entries / 92 file blobs.
+- React 19.3 + TypeScript, Vite 8.3, lucide-react.
+- Vitest 5.1, Testing Library, jsdom, axe-core and Oxlint in the development toolchain.
+- Browser localStorage for profile/workspace, funding planner and essay drafts.
+- PWA manifest and service worker for app-shell/static asset caching.
+- Vercel static build with security response headers.
+- Root MIT LICENSE present.
 
-## Current architecture classification
+## Catalogue
+- 62 core scholarships in src/data.ts.
+- 15 supplemental records in src/dataSupplement.ts.
+- 13 regional records in src/dataRegional.ts.
+- 90 composed records total; 28 states and 8 UT portal starting points.
+- One scheme (CSSS) currently has a non-empty encoded eligibility ruleset; 89 require official review.
 
-Repository documentation (including SECURITY.md) describes a browser-only prototype. No authentication, backend, database or remote profile transmission is stated. Local browser state makes the prototype simpler and lower-risk in one respect, but it also means no cross-device sync, institutional admin or durable multi-user service has been established.
-
-## Customer hypotheses
-
-Students are the primary users. Potential distribution partners include colleges, scholarship offices, CSR foundations and NGOs. A college/CSR partner may be a more plausible payer than an individual student with limited ability to pay.
+## Product boundary
+README and SECURITY.md explicitly describe a browser-only prototype: no account authentication, backend API, database, cloud sync or remote profile transmission. This keeps the current privacy boundary simple but prevents shared workspaces, institutional administration and server-side reporting.
 
 ## Audit limitations
-
-Selected README/security docs and repository structure were reviewed. No complete source walk, live scholarship verification, test/build, legal review or student usability test was performed.
+Not all 92 blobs were read line-by-line. No tests/build/lint/typecheck, live issuer verification, browser/mobile accessibility review, user research, partner validation or legal review was executed. Local changes and branches are not visible via the remote GitHub API.
