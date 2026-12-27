@@ -1,36 +1,41 @@
 # Business and Startup Potential — Grantly
 
-## Verdict
+**Revised portfolio opportunity score: 70/100.** Relative portfolio prioritisation, not revenue forecast.
 
-**Promising student-impact concept; commercial potential requires payer validation.** Portfolio score: 73/100. The social problem is important, but many scholarship discovery sources are free and users may be price-sensitive.
+## Problem and user
+Students face fragmented scholarship discovery, complicated eligibility rules, deadline ambiguity and application preparation. The problem is significant, especially for first-generation and lower-income students. The current browser-only design reduces access friction and avoids central collection of student data.
 
-## Users and payer
+## Potential buyer
+Students are the primary users, but an individual subscription is a poor default because the audience is price-sensitive and the service supports financial access. More plausible payer hypotheses:
+- Colleges/universities or scholarship offices funding access for cohorts.
+- CSR foundations and NGOs sponsoring student support.
+- Education programmes needing trusted scholarship information and application-preparation workflows.
 
-- User: high-school, undergraduate and postgraduate students and families.
-- Potential payer: colleges/universities, CSR foundations, NGOs, scholarship administrators and education-support programmes.
-- An individual-student subscription is not the default recommendation; access should not be paywalled for financially constrained students.
+No payer, budget owner, signed partner, paid pilot or procurement route has been verified.
 
-## Value hypothesis
+## Product strengths
+- 90 source-linked records with review notes and 36 state/UT portal starting links.
+- Conservative matching: one rule-coded scheme; other schemes remain manual-review, avoiding false eligibility certainty.
+- Browser-only local workspace avoids uploading student profiles, drafts and financial assumptions.
+- Functional discovery, tracker, funding arithmetic, essay scaffold, export/import and calendar tools.
+- 14 test files, strict TypeScript, lint, build and audit scripts are present (not run in this assessment).
 
-Reduce the cost and effort of finding suitable scholarships, understanding eligibility and completing applications on time.
+## Commercial limits
+- The 90 records share a 7 Nov 2026 review date, now 50 days old. Trust requires continuous curation, not just initial catalogue size.
+- Automatic eligibility currently covers one scholarship; 89 records need issuer review by the student.
+- No live ingestion, application API, deadline monitoring, reminders, institution admin, cohort reporting or account sync exists.
+- Free government portals, college offices, counsellors and search engines are substitutes.
+- A partner-funded model requires human curation, correction response times, support and measurable student outcomes.
 
-## Business models to test
-
-- B2B2C annual institution licence for verified catalogue and application support.
-- CSR/NGO sponsored access to student cohorts.
-- Scholarship administrator fee for verified application intake only where fair, transparent and lawful.
-- Optional paid institution analytics using aggregated/anonymised data; never sell student personal profiles.
-
-## Competitive substitutes
-
-Government and private scholarship portals, college offices, CSR foundation websites, education counsellors, search engines and social-media/WhatsApp groups.
+## Model to test
+A free student-facing PWA sponsored by colleges, CSR foundations, NGOs or scholarship programmes, with a paid institutional curation and cohort-support service. Price only against an actual institution budget and demonstrated reduction in incomplete applications or missed deadlines; do not price from a hypothetical student subscription.
 
 ## Validation gates
+1. Re-verify representative records with scheme specialists and students across at least two states and three student profiles.
+2. Interview 20 students and 5 institution/CSR/NGO administrators.
+3. Secure one paid design partner with a cohort and named budget owner.
+4. Measure correct discovery, source correction rate, application completion and repeat-season retention.
+5. Only then scope secure accounts/admin tools; preserve a free student core.
 
-1. Verify a representative catalogue across 3 student segments and 2 regions.
-2. Interview 20 students and 5 college/CSR administrators.
-3. Measure eligibility match accuracy and complete-application rate.
-4. Secure a distribution partner and a budget owner.
-5. Demonstrate repeat use across a full scholarship season.
-
-No revenue, institution partnership, completed-application uplift or award outcome evidence was verified.
+## Verdict
+**A credible social-impact product and conditional company candidate, not a validated business.** Grantly is stronger than a simple scholarship list because it combines source metadata and application preparation. Its path depends on institution/CSR distribution, recurring source maintenance and measurable outcomes. A consumer subscription is unlikely to be the strongest first model.
