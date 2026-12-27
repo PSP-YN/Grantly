@@ -1,32 +1,28 @@
 # Final Audit Verdict — Grantly
 
 ## Verdict
+**WELL-SCOPED BROWSER-ONLY SCHOLARSHIP PREPARATION PROTOTYPE — NOT YET A VALIDATED COMPANY OR PRODUCTION SCHOLARSHIP SERVICE.**
 
-**USEFUL BROWSER-ONLY PROTOTYPE — NOT A PRODUCTION SCHOLARSHIP SERVICE.**
+## What the source establishes
+- React/TypeScript/Vite PWA with no backend, authentication, database or remote student-profile transmission.
+- A 90-record static catalogue (62 core, 15 supplemental, 13 regional) and 36 state/UT portal starting links.
+- Source URLs, review dates and verification notes for every record.
+- Conservative deterministic eligibility evaluation: CSSS is the only record with encoded rules; other 89 require official review.
+- Local saved opportunities, application stages/checklists, journey progress, funding-gap arithmetic, statement scaffold, export/import and calendar export.
+- Fourteen tracked test files, scripts for lint/typecheck/test/build/npm audit, and root MIT licence.
 
-## What it is
+## Findings to fix
+1. Refresh all scholarship data: every record has a 7 Nov 2026 review date; some embedded deadlines are now past.
+2. Resolve import-order coupling between catalog.ts and store.ts; test supplemental and regional IDs through reload/import/export.
+3. Preserve invalid localStorage and provide recovery before default state overwrites it.
+4. Align App.tsx deadline filtering with the shared local date utility.
+5. Add accountable source curation/review and correction workflow.
+6. Secure one institution/CSR/NGO partner and demonstrate measurable application outcomes before backend expansion.
 
-Scholarship discovery and application-preparation concept intended to improve matching, planning and deadline tracking for students.
+## Commercial assessment
+**70/100.** Strongest route is a free student PWA funded by a college, CSR foundation, NGO or scholarship programme. Utility and cautious eligibility language are present, but no payer, partner, retention, application uplift or revenue evidence was verified. Do not treat student subscription as the default model.
 
-## Current evidence
-
-The repository's SECURITY.md describes a browser-only prototype with no authentication, backend, database or remote profile transmission. The actual catalogue freshness, eligibility correctness and application workflow were not independently tested.
-
-## Main blockers
-
-- No verified, continuously maintained source catalogue.
-- No independent eligibility rules benchmark.
-- No source approval/correction and deadline monitoring evidence.
-- No tests, browser compatibility or accessibility acceptance.
-- No partner distribution, payer or student outcome evidence.
-- No account/central persistence, if required by the final product.
-
-## Company potential
-
-Promising but requires validation. College/CSR/NGO-sponsored distribution is more plausible than charging individual students. A paid institution partner and measurable application completion improvement are required before expanding architecture.
-
-## Limitations
-
-No tests/build, live issuer verification, scholarship corpus audit, student usability study, legal/privacy review or paid partner validation was conducted. Not all source files were reviewed; local changes were not visible via GitHub API.
+## Release and audit limitations
+No tests, lint, typecheck, build, npm audit, browser/PWA test, live issuer verification, accessibility run, student interview, legal review or paid pilot was executed. Fourteen test files exist, but their presence does not prove they pass. The audit covers selected paths, not all lines of all 92 blobs. Local dirty state/unpushed branches were not visible. No source code, user data, deployment, release or GitHub Actions setting was changed.
 
 **Audit status: PARTIAL / NOT COMPLETE.**
