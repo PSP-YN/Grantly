@@ -1,21 +1,24 @@
 # Gap Analysis — Grantly
 
 ## P0 — Information integrity
+- Refresh the 90 entries before the next application cycle. All current source review dates are 7 Nov 2026; some stored deadline dates have passed.
+- Add a freshness policy with visible stale/expired/paused status and a curator review queue. Current tests validate date format, not source age or truth.
+- Keep incomplete rule sets in “Official review required”. Do not expand automatic eligibility until conditions, exclusions, course, year, domicile and renewal paths are source-backed.
+- Add source approval, review history and correction/report workflow.
 
-- **GRA-P0-01:** Every scholarship needs an official source URL, issuer, eligibility rules, amount, deadline, effective date and last-verified timestamp.
-- **GRA-P0-02:** Expired, superseded or uncertain offers must be clearly labelled or hidden; do not infer current availability from static seed data.
-- **GRA-P0-03:** Eligibility output must explain exact rules matched/missed and avoid presenting a legal/official eligibility decision.
-- **GRA-P0-04:** Add a scholarship-source approval and correction workflow before scale.
+## P1 — Data integrity and local recovery
+- Remove import-order coupling by using one explicit canonical catalogue in discovery and persistence. Test core, supplemental and regional records through save/reload/export/import.
+- Distinguish missing localStorage from malformed data. Preserve raw invalid content and show recovery choices before overwrite.
+- Version workspace export schema and implement explicit migrations.
+- Use localDateISO consistently in App.tsx and calendar.ts; add component timezone-boundary tests.
+- Warn that JSON export contains profile, funding and essay data; consider optional client-side encrypted export.
 
-## P1 — Student trust and privacy
+## P2 — Product and commercial validation
+- Pilot with one college, CSR programme or NGO before building auth/cloud sync.
+- Measure source correction rate, student-relevant matches, completed applications, missed deadlines and repeat use.
+- Define institution curator workflow and sponsor reporting with aggregate/anonymised metrics only.
+- Do not sell student profiles or introduce a student paywall that undermines access.
+- Add accounts, secure document storage or institutional views only after a payer commits and privacy/security design is approved.
 
-- Document local browser storage and provide clear reset/export controls.
-- Never collect sensitive documents unless essential; provide deletion and secure handling if document upload is introduced.
-- Avoid AI-generated personal statements that invent marks, hardship, income, activities or credentials.
-- Provide application checklist and source citations, not unverified auto-submit.
-
-## P2 — Service and monetisation
-
-- Choose a student segment/region and verify data quality before backend expansion.
-- Consider partner distribution through college scholarship offices or CSR foundations.
-- Add accounts/backend only when cross-device persistence, admin review or institutional reporting is validated.
+## Release gate
+Recheck high-priority records against official live notices before the next cycle. Before a multi-user product, complete threat modelling, access control, storage, deletion, consent and legal review.
